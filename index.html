@@ -101,7 +101,7 @@
         </div>
       </div>
     </header>
-    <main>
+    <>
       <!-- HERO SECTION -->
       <section class="hero">
         <div class="container hero-container">
@@ -412,60 +412,172 @@
         </div>
       </section>
       <!-- FORM SECTION -->
-      <section id="form" class="rent">
-        <h2 class="rent-title">Rent a yacht now</h2>
-        <img src="./img/photo3.jpg" alt="yaht-night" class="rent-img" />
-        <form action="" class="rent-form"></form>
-        <button type="submit">Send</button>
+      <section class="rent" id="form">
+        <div class="container rent-container">
+          <div class="rent-content">
+            <h2 class="rent-title">Rent a yacht now</h2>
+
+            <form class="rent-form">
+              <label for="user-name" class="visually-hidden">Full name</label>
+              <input
+                type="text"
+                id="user-name"
+                name="user-name"
+                class="rent-input"
+                placeholder="Full Name"
+                autocomplete="name"
+                pattern="[\p{L}' \-]{2,}"
+                title="At least 2 letters"
+                required
+              />
+
+              <label for="user-email" class="visually-hidden">Email</label>
+              <input
+                type="email"
+                id="user-email"
+                name="user-email"
+                class="rent-input"
+                placeholder="Email"
+                autocomplete="email"
+                pattern="[A-Za-z0-9_.\-]+@[A-Za-z0-9_.\-]+\.[A-Za-z]{2,8}"
+                title="For example: name@example.com"
+                required
+              />
+
+              <label for="user-phone" class="visually-hidden"
+                >Phone number</label
+              >
+              <input
+                type="tel"
+                id="user-phone"
+                name="user-phone"
+                class="rent-input"
+                placeholder="Phone number"
+                autocomplete="tel"
+                pattern="^\+\d{2}-\d{3}-\d{3}-\d{2}-\d{2}$"
+                title="Format: +38-050-123-45-67"
+                required
+              />
+
+              <label for="user-comment" class="visually-hidden">Comment</label>
+              <textarea
+                id="user-comment"
+                name="user-comment"
+                class="rent-input rent-textarea"
+                placeholder="Comment"
+                required
+              ></textarea>
+
+              <button type="submit" class="rent-button">Send</button>
+            </form>
+          </div>
+
+          <picture class="rent-picture">
+            <source
+              media="(min-width: 1440px)"
+              srcset="./img/tablet/rent.jpg 1x, ./img/tablet/rent@2x.jpg 2x"
+              width="768"
+              height="534"
+            />
+            <source
+              media="(min-width: 1280px)"
+              srcset="./img/desktop/rent.jpg 1x, ./img/desktop/rent@2x.jpg 2x"
+              width="658"
+              height="534"
+            />
+            <source
+              media="(min-width: 768px)"
+              srcset="./img/tablet/rent.jpg 1x, ./img/tablet/rent@2x.jpg 2x"
+              width="768"
+              height="534"
+            />
+            <img
+              src="./img/mobile/rent.jpg"
+              srcset="./img/mobile/rent.jpg 1x, ./img/mobile/rent@2x.jpg 2x"
+              alt="Black yacht with underwater lights near mountains at night"
+              class="rent-img"
+              width="335"
+              height="412"
+              loading="lazy"
+            />
+          </picture>
+        </div>
       </section>
       <!-- Reviews SECTION -->
       <section class="reviews" id="reviews">
-        <h2 class="reviews-title">
-          YachtJet take pride in providing the best possible service and
-          experience to our customers
-        </h2>
-        <p class="reviews-text">
-          Our customers have enjoyed unforgettable moments on our yachts. Don't
-          just take our word for it - read on to find out what they have to say
-          about their journey with us.
-        </p>
-        <ul class="reviews-list">
-          <li class="reviews-item">
-            <img src="./img/avatar1.jpg" alt="John Wax" class="reviews-img" />
-            <h3 class="reviwes-title">John Wax</h3>
-            <p class="reviews-text">
-              I rented the Lagoon 620 with my family for a week-long vacation
-              and it was the best decision ever. The yacht was spacious,
-              comfortable, and luxurious, and the crew took care of everything.
-            </p>
-          </li>
-          <li class="reviews-item">
-            <img
-              src="./img/avatar2.jpg"
-              alt="Victoria Romashenko"
-              class="reviews-img"
-            />
-            <h3 class="reviwes-title">Victoria Romashenko</h3>
-            <p class="reviews-text">
-              The Sunseeker Manhattan 66 was the perfect choice for our romantic
-              getaway. The yacht was beautifully designed, with all the
-              amenities we needed, and the crew was attentive and friendly.
-            </p>
-          </li>
-          <li class="reviews-item">
-            <img
-              src="./img/avatar3.jpg"
-              alt="Ihor Trachuk"
-              class="reviews-img"
-            />
-            <h3 class="reviwes-title">Ihor Trachuk</h3>
-            <p class="reviews-text">
-              The Azimut 80 was the most luxurious yacht I've ever been on. The
-              cabins were spacious and elegant, and the outdoor areas were
-              perfect for relaxing and entertaining. Worth every penny!
-            </p>
-          </li>
-        </ul>
+        <div class="container reviews-container">
+          <h2 class="reviews-title">
+            YachtJet take pride in providing the best possible service and
+            experience to our customers
+          </h2>
+          <p class="reviews-lead">
+            Our customers have enjoyed unforgettable moments on our yachts.
+            Don't just take our word for it - read on to find out what they have
+            to say about their journey with us.
+          </p>
+          <ul class="reviews-list">
+            <li class="reviews-item">
+              <img
+                src="./img/avatars/avatar-1.jpg"
+                srcset="
+                  ./img/avatars/avatar-1.jpg    1x,
+                  ./img/avatars/avatar-1@2x.jpg 2x
+                "
+                alt="Portrait of John Wax"
+                class="reviews-img"
+                width="56"
+                height="56"
+                loading="lazy"
+              />
+              <h3 class="reviews-name">John Wax</h3>
+              <p class="reviews-quote">
+                I rented the Lagoon 620 with my family for a week-long vacation
+                and it was the best decision ever. The yacht was spacious,
+                comfortable, and luxurious, and the crew took care of everything.
+              </p>
+            </li>
+            <li class="reviews-item">
+              <img
+                src="./img/avatars/avatar-2.jpg"
+                srcset="
+                  ./img/avatars/avatar-2.jpg    1x,
+                  ./img/avatars/avatar-2@2x.jpg 2x
+                "
+                alt="Portrait of Victoria Romashenko"
+                class="reviews-img"
+                width="56"
+                height="56"
+                loading="lazy"
+              />
+              <h3 class="reviews-name">Victoria Romashenko</h3>
+              <p class="reviews-quote">
+                The Sunseeker Manhattan 66 was the perfect choice for our
+                romantic getaway. The yacht was beautifully designed, with all
+                the amenities we needed, and the crew was attentive and friendly.
+              </p>
+            </li>
+            <li class="reviews-item">
+              <img
+                src="./img/avatars/avatar-3.jpg"
+                srcset="
+                  ./img/avatars/avatar-3.jpg    1x,
+                  ./img/avatars/avatar-3@2x.jpg 2x
+                "
+                alt="Portrait of Ihor Trachuk"
+                class="reviews-img"
+                width="56"
+                height="56"
+                loading="lazy"
+              />
+              <h3 class="reviews-name">Ihor Trachuk</h3>
+              <p class="reviews-quote">
+                The Azimut 80 was the most luxurious yacht I've ever been on.
+                The cabins were spacious and elegant, and the outdoor areas were
+                perfect for relaxing and entertaining. Worth every penny!
+              </p>
+            </li>
+          </ul>
+        </div>
       </section>
     </main>
     <footer class="footer-content">
