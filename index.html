@@ -339,34 +339,77 @@
         </div>
       </section>
       <!-- BENEFITS SECTION-->
-      <section>
-        <ul>
-          <li class="benefits-list">
-            <h3 class="benefits-title">01</h3>
-            <p class="benefits-text">
-              Swimming and water sports: try your hand at water skiing
-            </p>
-          </li>
-          <li class="benefits-list">
-            <h3 class="benefits-title">02</h3>
-            <p class="benefits-text">Fishing: try to catch your own dinner</p>
-          </li>
-          <li class="benefits-list">
-            <h3 class="benefits-title">03</h3>
-            <p class="benefits-text">
-              Sightseeing tours: take a shore or island tour, enjoy the views
-              and sunsets from the water
-            </p>
-          </li>
-          <li class="benefits-list">
-            <h3 class="benefits-title">04</h3>
-            <p class="benefits-text">
-              Rest and relaxation: read a book or listen to music while enjoying
-              the outdoor atmosphere.
-            </p>
-          </li>
-        </ul>
-        <img src="./img/photo2.jpg" alt="yaht-night" class="benefits-img" />
+      <section class="benefits">
+        <div class="container benefits-container">
+          <h2 class="visually-hidden">Advantages of renting a yacht</h2>
+          <div class="benefits-card">
+            <ol class="benefits-list">
+              <li class="benefits-item">
+                <p class="benefits-text">
+                  Swimming and water sports: try your hand at water skiing
+                </p>
+              </li>
+              <li class="benefits-item">
+                <p class="benefits-text">
+                  Fishing: try to catch your own dinner
+                </p>
+              </li>
+              <li class="benefits-item">
+                <p class="benefits-text">
+                  Sightseeing tours: take a shore or island tour, enjoy the
+                  views and sunsets from the water
+                </p>
+              </li>
+              <li class="benefits-item">
+                <p class="benefits-text">
+                  Rest and relaxation: read a book or listen to music while
+                  enjoying the outdoor atmosphere.
+                </p>
+              </li>
+            </ol>
+          </div>
+          <picture class="benefits-picture">
+            <source
+              media="(min-width: 1440px)"
+              srcset="
+                ./img/tablet/benefits.jpg    1x,
+                ./img/tablet/benefits@2x.jpg 2x
+              "
+              width="704"
+              height="424"
+            />
+            <source
+              media="(min-width: 1280px)"
+              srcset="
+                ./img/desktop/benefits.jpg    1x,
+                ./img/desktop/benefits@2x.jpg 2x
+              "
+              width="432"
+              height="424"
+            />
+            <source
+              media="(min-width: 768px)"
+              srcset="
+                ./img/tablet/benefits.jpg    1x,
+                ./img/tablet/benefits@2x.jpg 2x
+              "
+              width="704"
+              height="424"
+            />
+            <img
+              src="./img/mobile/benefits.jpg"
+              srcset="
+                ./img/mobile/benefits.jpg    1x,
+                ./img/mobile/benefits@2x.jpg 2x
+              "
+              alt="Dining table and sofa on the open deck of a yacht"
+              class="benefits-img"
+              width="335"
+              height="424"
+              loading="lazy"
+            />
+          </picture>
+        </div>
       </section>
       <!-- FORM SECTION -->
       <section id="form" class="rent">
